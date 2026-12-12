@@ -1,6 +1,6 @@
 # Your Dog's One-Line Yelp Review of Living With You
 
-> 4/5 stars: walkies cancelled for rain that never came, dinner 40 minutes late, yet he sobbed into my fur at 3am - terrible service, would never leave.
+> 4/5 stars: walkies cancelled for rain that never came, dinner 40 minutes late, left slipper still missing, yet he sobbed into my fur at 3am - terrible service, would never leave.
 
 An entry for the make.fun bounty "Your Dog's One-Line Yelp Review of Living With You". A 4-star review with a full list of complaints and one reason never to leave. Running `main.ts` with Node writes the line to `/output/entry.txt`.
 
